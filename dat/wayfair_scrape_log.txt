@@ -80086,3 +80086,11 @@ Failed fetches: 10
 Success rate: 0.00%
 Average time per URL: 11.62 seconds
 ========================================
+
+[2026-11-30 11:26:12] New Run
+Total URLs: 10
+Successful fetches: 9
+Failed fetches: 1
+Success rate: 90.00%
+Average time per URL: 18.43 seconds
+========================================
