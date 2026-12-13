@@ -80286,3 +80286,11 @@ Failed fetches: 1
 Success rate: 90.00%
 Average time per URL: 20.28 seconds
 ========================================
+
+[2026-12-13 12:04:12] New Run
+Total URLs: 10
+Successful fetches: 6
+Failed fetches: 4
+Success rate: 60.00%
+Average time per URL: 96.46 seconds
+========================================
